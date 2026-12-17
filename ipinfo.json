@@ -1,7 +1,7 @@
 {
-  "ip": "172.202.110.249",
+  "ip": "20.186.237.139",
   "asn": 8075,
-  "org": "Microsoft Limited",
+  "org": "Microsoft Corporation",
   "continent": "NA",
   "country": "US",
   "region": "Iowa",
@@ -15,6 +15,6 @@
   "longitude": "-93.60911",
   "offset": -21600,
   "timezone": "America/Chicago",
-  "colo": "MSP",
+  "colo": "CMH",
   "warp": "off"
 }
